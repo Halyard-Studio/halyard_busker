@@ -13,7 +13,7 @@ The client only sends *which* tip option was picked. The server looks up the amo
 
 ## Install
 
-1. Download the latest release zip (or clone this repo) and put the `halyard_core` and `halyard_busker` folders in your `resources` folder, for example `resources/[halyard]/`.
+1. Download **[halyard_busker_1.0.5.zip](https://github.com/Halyard-Studio/halyard_busker/releases/latest)** from Releases and put the `halyard_core` and `halyard_busker` folders in your `resources` folder, for example `resources/[halyard]/`.
 2. In `server.cfg`, after your framework and target:
    ```
    ensure halyard_core
